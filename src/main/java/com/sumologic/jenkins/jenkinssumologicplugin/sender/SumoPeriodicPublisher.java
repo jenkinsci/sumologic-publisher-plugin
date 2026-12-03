@@ -12,7 +12,7 @@ import hudson.model.Queue;
 import hudson.model.*;
 import hudson.model.queue.WorkUnit;
 import jenkins.model.Jenkins;
-import org.apache.commons.collections.CollectionUtils;
+import org.apache.commons.collections4.CollectionUtils;
 
 import java.util.*;
 import java.util.concurrent.TimeUnit;

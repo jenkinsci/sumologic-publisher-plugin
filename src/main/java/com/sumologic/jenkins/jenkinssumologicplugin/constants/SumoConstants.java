@@ -1,7 +1,7 @@
 package com.sumologic.jenkins.jenkinssumologicplugin.constants;
 
 import com.sumologic.jenkins.jenkinssumologicplugin.sender.LogSender;
-import org.apache.commons.lang.time.FastDateFormat;
+import org.apache.commons.lang3.time.FastDateFormat;
 
 import java.util.Arrays;
 import java.util.Collections;

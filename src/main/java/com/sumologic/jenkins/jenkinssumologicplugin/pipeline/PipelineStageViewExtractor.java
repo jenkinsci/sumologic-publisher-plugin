@@ -7,8 +7,8 @@ import com.sumologic.jenkins.jenkinssumologicplugin.sender.LogSenderHelper;
 import edu.umd.cs.findbugs.annotations.SuppressFBWarnings;
 import hudson.console.AnnotatedLargeText;
 import hudson.model.Result;
-import org.apache.commons.collections.CollectionUtils;
-import org.apache.commons.lang.StringUtils;
+import org.apache.commons.collections4.CollectionUtils;
+import org.apache.commons.lang3.StringUtils;
 import org.jenkinsci.plugins.workflow.actions.ErrorAction;
 import org.jenkinsci.plugins.workflow.actions.LogAction;
 import org.jenkinsci.plugins.workflow.flow.FlowExecution;
@@ -29,7 +29,7 @@ import static com.sumologic.jenkins.jenkinssumologicplugin.constants.SumoConstan
 import static com.sumologic.jenkins.jenkinssumologicplugin.constants.SumoConstants.JENKINS_MAIN;
 import static com.sumologic.jenkins.jenkinssumologicplugin.sender.LogSenderHelper.sendPipelineStages;
 
-@SuppressFBWarnings({"DM_DEFAULT_ENCODING", "RV_RETURN_VALUE_IGNORED"})
+@SuppressFBWarnings("RV_RETURN_VALUE_IGNORED")
 public class PipelineStageViewExtractor {
     private static final LogSenderHelper logSenderHelper = LogSenderHelper.getInstance();
     private static final Logger LOG = Logger.getLogger(PipelineStageViewExtractor.class.getName());

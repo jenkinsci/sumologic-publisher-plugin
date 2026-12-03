@@ -18,9 +18,9 @@ Plugin can be installed and used with global configuration. Below are set of fea
 
 ## Installation
 
-In `manage plugins`, search for `sumologic-publisher` version `2.2.2` and install the plugin.
+In `manage plugins`, search for `sumologic-publisher` version `2.2.8` and install the plugin.
 
-Tested with Jenkins version `2.426.3` and java version 11. In case of any issue, please raise a [issue](https://github.com/jenkinsci/sumologic-publisher-plugin/issues).
+Tested with Jenkins version `2.541.3` and java version 21. In case of any issue, please raise a [issue](https://github.com/jenkinsci/sumologic-publisher-plugin/issues).
 
 ## Configuration
 
@@ -90,7 +90,7 @@ Download the [SumoLogicPublisherConfiguration.groovy](https://github.com/jenkins
 
 	The following build environment is required to build the plugin
 
-	* `Java 11` and `Maven 3.6.x`.
+	* `Java 21` and `Maven 3.9.x`.
 
 - ### Build
 

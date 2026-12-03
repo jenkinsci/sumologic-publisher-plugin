@@ -1,8 +1,7 @@
-def minimumLTS = "2.426.3"
+def minimumLTS = "2.541.3"
 def configurations = [
-    [ platform: "windows", jdk: "11", jenkins: minimumLTS ],
-    // Linux 11
-    [ platform: "linux", jdk: "11", jenkins: minimumLTS ],
+    [ platform: "linux", jdk: "21", jenkins: minimumLTS ],
+    [ platform: "windows", jdk: "21", jenkins: minimumLTS ],
 ]
 
 buildPlugin(configurations: configurations)
