@@ -17,7 +17,7 @@ import jenkins.metrics.impl.TimeInQueueAction;
 import jenkins.model.CauseOfInterruption;
 import jenkins.model.InterruptedBuildAction;
 import jenkins.model.Jenkins;
-import org.apache.commons.lang.StringUtils;
+import org.apache.commons.lang3.StringUtils;
 
 import java.io.BufferedReader;
 import java.lang.reflect.Method;
@@ -33,7 +33,7 @@ import java.util.regex.Pattern;
 import static com.sumologic.jenkins.jenkinssumologicplugin.constants.SumoConstants.*;
 import static com.sumologic.jenkins.jenkinssumologicplugin.sender.LogSenderHelper.sendTestResult;
 import static com.sumologic.jenkins.jenkinssumologicplugin.utility.TestCaseReport.getTestCaseReport;
-import static org.apache.commons.lang.reflect.MethodUtils.getAccessibleMethod;
+import static org.apache.commons.lang3.reflect.MethodUtils.getAccessibleMethod;
 
 /**
  * Sumo Logic plugin for Jenkins model.

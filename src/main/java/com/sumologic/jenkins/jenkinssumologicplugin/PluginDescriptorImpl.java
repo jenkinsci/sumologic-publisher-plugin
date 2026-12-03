@@ -23,7 +23,7 @@ import jenkins.model.Jenkins;
 import jenkins.security.SlaveToMasterCallable;
 import jenkins.util.Timer;
 import net.sf.json.JSONObject;
-import org.apache.commons.lang.StringUtils;
+import org.apache.commons.lang3.StringUtils;
 import org.apache.http.StatusLine;
 import org.kohsuke.accmod.Restricted;
 import org.kohsuke.accmod.restrictions.NoExternalUse;

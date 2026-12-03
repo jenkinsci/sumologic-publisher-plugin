@@ -3,7 +3,7 @@ package com.sumologic.jenkins.jenkinssumologicplugin.pipeline;
 
 import com.cloudbees.workflow.rest.external.ChunkVisitor;
 import com.sumologic.jenkins.jenkinssumologicplugin.constants.ParallelNodeTypeEnum;
-import org.apache.commons.lang.StringUtils;
+import org.apache.commons.lang3.StringUtils;
 import org.jenkinsci.plugins.workflow.actions.WorkspaceAction;
 import org.jenkinsci.plugins.workflow.cps.nodes.StepEndNode;
 import org.jenkinsci.plugins.workflow.cps.nodes.StepStartNode;
